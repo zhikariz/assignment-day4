@@ -1,0 +1,21 @@
+{
+  "name": "assignment-day4",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "typecheck": "bun check"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^7"
+  },
+  "dependencies": {
+    "@anvia/core": "^1.28.0",
+    "@anvia/openai": "^1.6.0",
+    "@tavily/core": "^1.1.0",
+    "zod": "^4.6.7"
+  }
+}
